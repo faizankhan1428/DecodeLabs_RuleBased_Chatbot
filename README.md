@@ -317,14 +317,6 @@ This project adheres to:
 
 ---
 
-## 🤝 Support
-
-For questions or issues related to this project:
-- **Email**: support@decodelabs.com
-- **Training Portal**: [Decode Labs Learning Management System]
-
----
-
 ## 📄 License
 
 This project is part of the Decode Labs Industrial Training Kit and is intended for educational purposes.
@@ -333,7 +325,7 @@ This project is part of the Decode Labs Industrial Training Kit and is intended 
 
 <div align="center">
 
-**Built with ❤️ by Decode Labs**
+**Built with ❤️ by Muhammad Faizan**
 
 *Empowering the next generation of engineers through practical, industry-relevant training.*
 
